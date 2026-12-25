@@ -1,0 +1,26 @@
+{
+ "site": "Soilhosting",
+ "for": "https://soilguessr.com",
+ "maps": [
+  {
+   "id": "around-the-world",
+   "name": "Around the World",
+   "about": "500 random towns in countries with Street View (GeoNames, CC BY 4.0). Soil from tools/soil_for_map.py.",
+   "spots": 500,
+   "withSoil": 67,
+   "bytes": 65380,
+   "path": "world/around-the-world.json",
+   "world": true
+  },
+  {
+   "id": "soils-of-the-world",
+   "name": "Soils of the World",
+   "about": "20 roadside spots on very different soils. Soil from SoilGrids (ISRIC, CC BY 4.0).",
+   "spots": 20,
+   "withSoil": 20,
+   "bytes": 8715,
+   "path": "maps/soils-of-the-world.json",
+   "world": false
+  }
+ ]
+}
